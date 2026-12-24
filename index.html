@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoltBroker Co. | Independent Commercial Solar Tenders (100kW–1MW)</title>
+<meta name="description" content="Independent commercial solar &amp; energy brokerage. Blind competitive tenders across CEC-approved EPCs for 100kW–1MW solar, batteries and energy management. ABN 35 885 771 401.">
+<link rel="icon" href="vb-logo.jpg">
+<link rel="canonical" href="https://voltbrokerco.com.au/">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1440px;
+    background: #FFFFFF;
+    color: #000F24;
+    font-family: 'DejaVu Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .gold-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #B8860B 0%, #F1D06E 45%, #D4AF37 72%, #A67C00 100%);
+    color: #000F24;
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 1px solid #9E7314;
+    box-shadow: 0 6px 18px rgba(184,134,11,0.3);
+  }
+  .navy-btn {
+    display: inline-block;
+    background: #000F24;
+    color: #FFFFFF;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 1.5px solid #D4AF37;
+  }
+  /* Nav */
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 72px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB;
+  }
+  .nav-brand { display: flex; align-items: center; gap: 14px; }
+  .nav-logo-box {
+    width: 46px; height: 46px; border-radius: 10px; overflow: hidden;
+    background: #000F24; display: flex; align-items: center; justify-content: center;
+    border: 1.5px solid #D4AF37;
+  }
+  .nav-logo-box img { width: 56px; height: 56px; object-fit: cover; object-position: center 32%; }
+  .nav-wordmark { font-family: 'Georgia', serif; font-size: 22px; letter-spacing: 2px; color: #000F24; }
+  .nav-wordmark span.gold { color: #B8860B; font-weight: 700; }
+  .nav-links { display: flex; gap: 34px; font-size: 14px; font-weight: 600; color: #334155; }
+
+  /* Hero - Crisp White Left + High-Contrast Navy Proof Card Right */
+  .hero {
+    padding: 66px 72px 62px;
+    background: #FFFFFF;
+    display: flex; align-items: center; justify-content: space-between; gap: 52px;
+  }
+  .hero-left { flex: 1.15; }
+  .eyebrow {
+    display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: 2px;
+    text-transform: uppercase; color: #9E7314; background: #FBF6E6;
+    border: 1px solid #E5C97B; padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+  }
+  .hero h1 { font-size: 56px; line-height: 1.07; font-weight: 800; color: #000F24; letter-spacing: -1.2px; margin-bottom: 18px; }
+  .hero h1 span { color: #B8860B; }
+  .hero p.sub { font-size: 17.5px; color: #475569; max-width: 580px; margin-bottom: 28px; line-height: 1.6; }
+  .hero-ctas { display: flex; gap: 14px; align-items: center; margin-bottom: 30px; }
+  .hero-stats { display: flex; gap: 38px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .stat-val { font-size: 24px; font-weight: 800; color: #000F24; }
+  .stat-lbl { font-size: 11.5px; color: #64748B; text-transform: uppercase; letter-spacing: 0.8px; }
+
+  /* High-Contrast Navy Hero Proof Card */
+  .deal-card {
+    flex: 0.85;
+    background: #000F24;
+    color: #FFFFFF;
+    border: 2px solid #D4AF37;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 22px 50px rgba(0,15,36,0.18);
+  }
+  .deal-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 16px; border-bottom: 1px solid rgba(212,175,55,0.3); margin-bottom: 16px;
+  }
+  .deal-title { font-size: 17px; font-weight: 800; color: #FFFFFF; }
+  .deal-badge {
+    font-size: 11px; font-weight: 700; color: #000F24;
+    background: linear-gradient(135deg, #E6C15A, #D4AF37);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .deal-row {
+    display: flex; justify-content: space-between; padding: 11px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 14.5px;
+  }
+  .deal-row span.k { color: #9FB2C9; }
+  .deal-row span.v { font-weight: 700; color: #FFFFFF; }
+  .deal-row span.v.gold { color: #F1D06E; }
+  .deal-note { font-size: 11px; color: #64748B; margin-top: 14px; }
+
+  /* Gold-Trimmed Incentive Strip */
+  .incentive-bar {
+    background: #FAF6EA;
+    color: #000F24;
+    padding: 16px 72px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1.5px solid #D4AF37;
+    border-bottom: 1.5px solid #D4AF37;
+    font-size: 14px;
+  }
+  .incentive-bar strong { color: #9E7314; }
+
+  /* SECTION 1: TWO FLAGSHIP OFFERS (BIG, IMPOSSIBLE TO MISS) */
+  .section { padding: 62px 72px; background: #FFFFFF; }
+  .sec-kicker { font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: #B8860B; margin-bottom: 6px; }
+  .sec-title { font-size: 36px; font-weight: 800; color: #000F24; margin-bottom: 30px; letter-spacing: -0.5px; }
+  .flagship-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 52px; }
+  .flag-navy {
+    background: #000F24; color: #FFFFFF; border: 2px solid #D4AF37;
+    border-radius: 18px; padding: 36px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .flag-gold {
+    background: linear-gradient(180deg, #FCF8EC 0%, #FFFFFF 100%);
+    color: #000F24; border: 2px solid #D4AF37;
+    border-radius: 18px; padding: 36px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .flag-pill {
+    display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1.4px;
+    text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; width: fit-content;
+  }
+  .flag-navy .flag-pill { background: rgba(212,175,55,0.18); color: #F1D06E; border: 1px solid #D4AF37; }
+  .flag-gold .flag-pill { background: #000F24; color: #F1D06E; }
+  .flag-price { font-size: 38px; font-weight: 800; line-height: 1.1; margin-bottom: 10px; }
+  .flag-navy .flag-price { color: #F1D06E; }
+  .flag-gold .flag-price { color: #000F24; }
+  .flag-title { font-size: 23px; font-weight: 800; margin-bottom: 14px; }
+  .flag-list { list-style: none; margin-bottom: 26px; font-size: 14.5px; line-height: 1.85; }
+  .flag-navy .flag-list { color: #CBD5E1; }
+  .flag-gold .flag-list { color: #334155; }
+
+  /* SECTION 2: 6 SECONDARY ADD-ONS (CLEAN, CLEARLY SECONDARY) */
+  .sub-kicker { font-size: 12px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: #64748B; margin-bottom: 16px; }
+  .addon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .addon {
+    background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #D4AF37;
+    border-radius: 10px; padding: 18px 20px;
+  }
+  .addon h4 { font-size: 15.5px; font-weight: 800; color: #000F24; margin-bottom: 5px; }
+  .addon p { font-size: 13px; color: #64748B; line-height: 1.5; }
+
+  /* Footer */
+  .footer {
+    background: #000F24; color: #FFFFFF; padding: 38px 72px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 3px solid #D4AF37;
+  }
+  .footer-left { display: flex; align-items: center; gap: 18px; }
+  .footer-logo-wrap {
+    width: 68px; height: 68px; border-radius: 10px; overflow: hidden;
+    background: #000F24; border: 1.5px solid #D4AF37; display: flex; align-items: center; justify-content: center;
+  }
+  .footer-logo-wrap img { width: 64px; height: 64px; object-fit: contain; }
+  .footer-right { text-align: right; font-size: 14px; color: #CBD5E1; line-height: 1.8; }
+  .footer-right strong { color: #F1D06E; }
+
+  /* Launch additions: working links, payment tiers, mobile */
+  html { scroll-behavior: smooth; }
+  body { width: 100%; max-width: 1440px; margin: 0 auto; }
+  .nav-links a { color: inherit; text-decoration: none; }
+  .footer-right a { text-decoration: none; }
+  .pay-tiers { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pay-tier { flex: 1 1 0; min-width: 150px; padding: 13px 14px; font-size: 14px; text-align: center; white-space: nowrap; }
+  .pay-tiers.light { margin-top: 12px; }
+  .pay-tiers.light .pay-tier { font-size: 12.5px; padding: 10px 10px; min-width: 0; }
+  @media (max-width: 900px) {
+    .nav { padding: 14px 20px; flex-wrap: wrap; gap: 12px; }
+    .nav-links { display: none; }
+    .hero { flex-direction: column; align-items: stretch; padding: 40px 20px; gap: 32px; }
+    .hero h1 { font-size: 38px; }
+    .hero-ctas { flex-direction: column; align-items: stretch; }
+    .hero-ctas a { text-align: center; }
+    .hero-stats { flex-wrap: wrap; gap: 20px; }
+    .incentive-bar { flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 20px; }
+    .section { padding: 44px 20px; }
+    .sec-title { font-size: 28px; }
+    .flagship-grid { grid-template-columns: 1fr; }
+    .flag-navy, .flag-gold { padding: 26px 22px; }
+    .addon-grid { grid-template-columns: 1fr; }
+    .footer { flex-direction: column; align-items: flex-start; gap: 20px; padding: 32px 20px; }
+    .footer-right { text-align: left; }
+    .hero-ctas a, .gold-btn, .navy-btn { white-space: nowrap; }
+    .pay-tiers.light { flex-direction: column; }
+    .pay-tiers.light .pay-tier { width: 100%; white-space: nowrap; }
+    .flag-price { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-brand">
+      <div class="nav-logo-box"><img src="vb-logo.jpg" /></div>
+      <div class="nav-wordmark"><strong>VOLT</strong>BROKER <span class="gold">CO.</span></div>
+    </div>
+    <div class="nav-links">
+      <a href="#tenders">Solar Tenders</a>
+      <a href="#retainers">Monthly Retainers</a>
+      <a href="#addons">Add-On Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="gold-btn" style="padding:11px 24px;font-size:13.5px;" href="mailto:hello@voltbrokerco.com.au?subject=Request%20Free%20Tender">Request Free Tender &rarr;</a>
+  </div>
+
+  <div class="hero" id="tenders">
+    <div class="hero-left">
+      <div class="eyebrow">Independent Commercial Energy Brokerage &bull; Australia-Wide</div>
+      <h1>Commercial Solar Tenders.<br><span>Engineered for Return.</span></h1>
+      <p class="sub">Blind competitive tenders across Australia&rsquo;s top CEC-approved EPCs for 100kW&ndash;1MW solar, BESS batteries, and ongoing energy management &mdash; with <strong>$0 client brokerage fee</strong>.</p>
+      <div class="hero-ctas">
+        <a class="gold-btn" style="padding:16px 32px;font-size:15.5px;" href="mailto:hello@voltbrokerco.com.au?subject=Request%20Free%203-EPC%20Tender%20Pack">Request Free 3-EPC Tender Pack &rarr;</a>
+        <a class="navy-btn" style="padding:15px 26px;font-size:15px;" href="#retainers">Explore Monthly Retainers</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-val">100kW&ndash;1MW</div><div class="stat-lbl">Commercial Scope</div></div>
+        <div><div class="stat-val">3&ndash;5 Bids</div><div class="stat-lbl">CEC-Approved EPCs</div></div>
+        <div><div class="stat-val">$0 Upfront</div><div class="stat-lbl">Client Broker Fee</div></div>
+      </div>
+    </div>
+
+    <div class="deal-card">
+      <div class="deal-header">
+        <div class="deal-title">250kW Warehouse Tender</div>
+        <div class="deal-badge">Illustrative Example</div>
+      </div>
+      <div class="deal-row"><span class="k">System Scope</span><span class="v">250kW Rooftop Solar</span></div>
+      <div class="deal-row"><span class="k">Federal Incentive</span><span class="v gold">Upfront STCs (Oct 2026 Rules)</span></div>
+      <div class="deal-row"><span class="k">Competing Quotes</span><span class="v">3&ndash;5 Vetted EPC Bids</span></div>
+      <div class="deal-row"><span class="k">Client Brokerage Fee</span><span class="v gold">$0 (EPC-Funded)</span></div>
+      <div class="deal-row"><span class="k">Indicative Payback</span><span class="v">2.8 &ndash; 3.5 Years*</span></div>
+      <div class="deal-note">*Illustrative example only. Actual STCs, savings, and payback depend on site interval data and final EPC engineering.</div>
+    </div>
+  </div>
+
+  <div class="incentive-bar">
+    <div><strong>2026&ndash;2027 Incentive Window:</strong> &nbsp;100kW&ndash;1MW commercial solar now earns <strong>Upfront STCs</strong> (effective 1 Oct 2026)</div>
+    <div><strong>Battery Deadline:</strong> &nbsp;Federal 5&ndash;100kWh battery certificates step down <strong>1 April 2027</strong></div>
+  </div>
+
+  <div class="section">
+    <div class="sec-kicker">Two Flagship Ways We Work</div>
+    <div class="sec-title">Start With a $0 Tender &mdash; or Lock In Ongoing Savings</div>
+
+    <div class="flagship-grid" id="offers">
+      <div class="flag-navy" id="tender-offer">
+        <div>
+          <div class="flag-pill">Flagship 01 &bull; Core Brokerage</div>
+          <div class="flag-price">$0 Client Fee</div>
+          <div class="flag-title">100kW&ndash;1MW Commercial Solar Tenders</div>
+          <ul class="flag-list">
+            <li>&bull; 3&ndash;5 blind, apples-to-apples bids from tier-1 CEC-approved EPCs</li>
+            <li>&bull; Capture new Oct 2026 upfront STCs + VIC VEU discounts (30&ndash;200kW)</li>
+            <li>&bull; Winning EPC pays our disclosed introducer fee &mdash; zero cost to you</li>
+          </ul>
+        </div>
+        <a class="gold-btn" style="padding:14px 28px;font-size:14.5px;text-align:center;" href="mailto:hello@voltbrokerco.com.au?subject=Request%20Free%203-EPC%20Tender%20Pack">Request Free 3-EPC Tender Pack &rarr;</a>
+      </div>
+
+      <div class="flag-gold" id="retainers">
+        <div>
+          <div class="flag-pill">Flagship 02 &bull; Monthly Subscription</div>
+          <div class="flag-price">$490 &ndash; $1,500<span style="font-size:18px;font-weight:600;color:#64748B;">/mo</span></div>
+          <div class="flag-title">Ongoing Commercial Energy Management</div>
+          <ul class="flag-list">
+            <li>&bull; Monthly electricity bill validation &amp; retailer overcharge recovery</li>
+            <li>&bull; 30-min kVA peak-demand spike alerts &amp; July 1 network tariff resets</li>
+            <li>&bull; Ongoing solar, BESS battery &amp; VPP performance oversight</li>
+          </ul>
+        </div>
+        <div class="pay-tiers" data-stripe-pending="retainers">
+          <a class="navy-btn pay-tier" data-stripe="retainer-starter" href="mailto:hello@voltbrokerco.com.au?subject=Monthly%20Energy%20Retainer%20%E2%80%94%20Starter%20(%24490%2Fmo)">Starter &middot; $490/mo &rarr;</a>
+          <a class="navy-btn pay-tier" data-stripe="retainer-growth" href="mailto:hello@voltbrokerco.com.au?subject=Monthly%20Energy%20Retainer%20%E2%80%94%20Growth%20(%24990%2Fmo)">Growth &middot; $990/mo &rarr;</a>
+          <a class="navy-btn pay-tier" data-stripe="retainer-enterprise" href="mailto:hello@voltbrokerco.com.au?subject=Monthly%20Energy%20Retainer%20%E2%80%94%20Enterprise%20(%241%2C500%2Fmo)">Enterprise &middot; $1,500/mo &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-kicker">Additional Commercial Energy Add-Ons (Available Anytime)</div>
+    <div class="addon-grid" id="addons">
+      <div class="addon">
+        <h4>Commercial Batteries (BESS) &amp; VPP</h4>
+        <p>Peak shaving, backup &amp; VPP/FCAS grid income before the April 2027 certificate step-down.</p>
+      </div>
+      <div class="addon">
+        <h4>Roof Leasing &amp; Embedded Networks</h4>
+        <p>Turn idle warehouse &amp; retail roofs into passive rental income with zero CapEx.</p>
+      </div>
+      <div class="addon">
+        <h4>EV Fleet &amp; Workplace Charging</h4>
+        <p>Commercial AC/DC depot charging tenders paired directly with rooftop solar.</p>
+      </div>
+      <div class="addon">
+        <h4>Power Factor Correction &amp; Audits</h4>
+        <p>Eliminate kVA network demand penalties and uncover hidden rollover traps.</p>
+      </div>
+      <div class="addon">
+        <h4>VEU (VIC) &amp; ESS (NSW) Rebates</h4>
+        <p>Accredited provider introductions for commercial LED, HVAC &amp; heat-pump upgrades.</p>
+      </div>
+      <div class="addon">
+        <h4>Paid Feasibility &amp; O&amp;M Handover</h4>
+        <p>$1.5k&ndash;$3.5k independent tender reviews (credited on install) plus O&amp;M setup.</p>
+        <div class="pay-tiers light" data-stripe-pending="feasibility">
+          <a class="navy-btn pay-tier" data-stripe="feasibility-standard" href="mailto:hello@voltbrokerco.com.au?subject=Paid%20Feasibility%20%26%20Tender%20Review%20%E2%80%94%20Standard%20(%241%2C500)">Standard &middot; $1,500 &rarr;</a>
+          <a class="navy-btn pay-tier" data-stripe="feasibility-complex" href="mailto:hello@voltbrokerco.com.au?subject=Paid%20Feasibility%20%26%20Tender%20Review%20%E2%80%94%20Complex%20%2F%20Multi-Site%20(%243%2C500)">Complex / Multi-Site &middot; $3,500 &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer" id="contact">
+    <div class="footer-left">
+      <div class="footer-logo-wrap"><img src="vb-logo.jpg" /></div>
+      <div>
+        <div style="font-size:18px;font-weight:700;">Talia &middot; VoltBroker Co.</div>
+        <div style="font-size:13px;color:#94A3B8;">Independent Commercial Solar &amp; Energy Brokerage</div>
+      </div>
+    </div>
+    <div class="footer-right">
+      <a href="mailto:hello@voltbrokerco.com.au"><strong>hello@voltbrokerco.com.au</strong></a> &nbsp;|&nbsp; <strong>voltbrokerco.com.au</strong><br>
+      Melbourne, VIC &middot; Australia-Wide &nbsp;|&nbsp; ABN 35 885 771 401<br>
+      <span style="font-size:12px;color:#94A3B8;">EPC introducer fee terms: + GST if applicable.</span>
+    </div>
+  </div>
+</body>
+</html>
